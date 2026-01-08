@@ -1,0 +1,47 @@
+stages:
+  - build
+  - deploy
+
+variables:
+  BUILD_FOR: "microsite"
+  TAG_LATEST: $CI_REGISTRY_IMAGE/$CI_COMMIT_REF_NAME:latest
+
+docker:
+  stage: build
+  image: docker:latest
+  services:
+    - name: docker:dind
+  before_script:
+    - docker info
+    - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" $CI_REGISTRY
+  script:
+    - docker build --pull -t "$CI_REGISTRY_IMAGE" .
+    - docker push "$CI_REGISTRY_IMAGE"
+  only:
+    refs:
+     - development
+  artifacts:
+      paths:
+        - node_modules
+      expire_in: 6h
+
+deploy:
+  stage: deploy
+  image: alpine:latest
+  before_script:
+    - echo "mulai deploy ke server"
+    - 'which ssh-agent || ( apk update && apk add --no-cache openssh )'
+    - mkdir -p ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+    - chmod 700 ~/.ssh/id_rsa
+    - eval "$(ssh-agent -s)"
+    - ssh-add ~/.ssh/id_rsa
+    - '[[ -f /.dockerenv ]] && echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config'
+
+  script:
+    - ssh -o StrictHostKeyChecking=no ${SSH_USER}@${SSH_PRODUCTION} "docker pull registry.gitlab.com/it-team77/frontend/microsite-register-web"
+    - ssh -o StrictHostKeyChecking=no ${SSH_USER}@${SSH_PRODUCTION} "docker stop microsite-register-web || true && docker rm microsite-register-web || true"
+    - ssh -o StrictHostKeyChecking=no ${SSH_USER}@${SSH_PRODUCTION} "docker run -p 3000:3000 -d --name microsite-register-web registry.gitlab.com/it-team77/frontend/microsite-register-web"
+  only:
+    refs:
+     - development

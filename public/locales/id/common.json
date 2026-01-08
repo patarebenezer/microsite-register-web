@@ -1,0 +1,838 @@
+{
+  "emtek2": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "indosatpre": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "12% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "pintu": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "25K OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 24 Feb 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "LGEmployee": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 31 Dec 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "gooddoctormember": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "10% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 31 Januari 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "madamegie": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "B1G1 Djournal!",
+      "header_title": "Free 1 Nusa Rasa (R) for every purchase of any Frappe (L) at Djournal Coffee Gandaria City, Ground Floor \n Fill in your FOOMA phone number to claim this voucher"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Thank you! \n Go check your FOOMA account using the submitted number to claim your special B1G1 Djournal Coffee voucher 💙",
+      "download": "Download Now"
+    }
+  },
+  "ait": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "kpmg": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 13 Oct 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "admedika": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "hm": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "traveloka": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "smartfren": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER",
+      "errorNumberValidation": "Maaf khusus nomor smarfren"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "celebrityfitness": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "fitnessfirst": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "15% OFF",
+      "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "mekari": {
+    "onboarding": {
+      "quick_register": "REGISTER NOW",
+      "head_title": "12% OFF ",
+      "header_title": "No minimum purchase \n Valid from 5 March 2023 at all ISMAYA outlets \n *Terms and Conditions applied"
+    },
+    "verify": {
+      "step1of2": "Step 1 of 2",
+      "placeholder": "Phone number*",
+      "verifyNumber": "Verify your number.",
+      "verifyNumberInfo": "Verify your mobile number by entering OTP code sent via SMS.",
+      "buttonVerify": "VERIFY NUMBER"
+    },
+    "otp": {
+      "resendOtp": "Resend OTP in 30 seconds",
+      "button": "Verify",
+      "sendto": "sent to +62",
+      "resentManualOTp": "Resend OTP"
+    },
+    "formData": {
+      "step1of2": "Step 2 of 2",
+      "fill": "Fill your details.",
+      "phoneNumber": "Phone number*",
+      "fullname": "Full name*",
+      "dob": "Date of birth*",
+      "email": "E-mail address*",
+      "button": "SUBMIT"
+    },
+    "complete": {
+      "thankyou": "Join the revolution of personalised \n F&B discovery",
+      "download": "Download Now"
+    }
+  },
+  "onboarding": {
+    "quick_register": "Yuk Daftar",
+    "head_title": "15% OFF ",
+    "header_title": "Tanpa pembelian minimum \n Berlaku sampai dengan 20 juni 2024 \n di semua outlet ISMAYA"
+  },
+  "verify": {
+    "step1of2": "Mulai yuk!",
+    "placeholder": "Nomor handphone*",
+    "verifyNumber": "Periksa dulu nomormu",
+    "verifyNumberInfo": "Nomor akan diperiksa menggunakan kode OTP via SMS",
+    "buttonVerify": "Diperiksa dulu ya",
+    "errorNumberValidation": "Maaf khusus nomor smarfren"
+  },
+  "otp": {
+    "resendOtp": "Kirim lagi OTP dalam",
+    "button": "Verifikasi",
+    "sendto": "Terkirim ke +62",
+    "resentManualOTp": "Kirim ulang otp"
+  },
+  "formData": {
+    "step1of2": "Sedikit lagi!",
+    "fill": "Yuk lengkapi datamu!",
+    "phoneNumber": "Nomor telepon seluler*",
+    "fullname": "Nama lengkap*",
+    "dob": " Tanggal lahir",
+    "email": "Alamat surel*",
+    "button": "Beres"
+  },
+  "complete": {
+    "thankyou_new": "Kunjungi outlet Ismaya lalu \n sebutkan nomer smartfrenmu saja!",
+    "thankyou_exist": "TERIMA KASIH! Kamu setia menjadi bagian dari ISMAYA",
+    "promo": "NIKMATI DISKON 15% SELAMA 1-30 NOPEMBER 2022",
+    "pin": "Pin Kamu",
+    "download": "Download Fooma di sini"
+  },
+  "promo-membership-smartfren": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 10% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Visit any Ismaya outlets \n 2. Inform our staff to use Smartfren 15% \n 3. Give your Smartfren numbers to our staff \n 4. Discount 15% will be applied to your transactions"
+  },
+  "promo-membership-kawan-lama": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 10% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Visit any Ismaya outlets \n 2. Inform our staff to use Kawan Lama 15% \n 3. Give your Kawan Lama numbers to our staff \n 4. Discount 15% will be applied to your transactions"
+  },
+  "promo-membership-mister-aladin": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 10% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Inform our staff to use Mister Aladin 10% discount \n 2. Show your profile page on Ismaya App that has tag Mister Aladin or state your phone number \n"
+  },
+  "promo-membership-fhp": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 10% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Inform our staff to use Falcon House Partners 10% discount \n 2. Show your profile page on Ismaya App that has tag Falcon House Partners or state your phone number \n"
+  },
+  "promo-membership-scout": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 15% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Inform our staff to use Scout Solusi Indonesia Partners 15% discount \n 2. Show your profile page on Ismaya App that has tag Scout Solusi Indonesia Partners or state your phone number \n"
+  },
+  "emtek": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee EMTEK Group. Customer wajib menunjukkan tagging EMTEK Group pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging EMTEK Group akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "promo-membership-rey-id": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 15% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Inform our staff to use Rey.id Partners 15% discount \n 2. Show your profile page on Fooma App that has tag Rey.id Partners or state your phone number \n"
+  },
+  "promo-membership-nxtpush": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Discount Corporate Rate 10% is valid at all Ismaya restaurant all brands \n 2. List of Ismaya Brands: A/A Brand, Dragonfly, Djournal Coffee, Djournal House, Kitchenette, Pizza e Birra, The people’s cafe,Tokyo Belly, Mr Fox, Osteria Gia, Publik Markette, Skye, Social Garden, Social House, Manarai dan Sushi Groove. \n 3. Dine-in Only, Applicable everyday (Monday to Sunday) \n 4. No minimum purchase. \n 5.  No maximum discounts.\n 6. Not applicable for alcohol \n 7. Cannot be accumulated with other vouchers programs \n 8. Cannot be combined with other promotions \n 9. Not applicable to get cashback coins. With these, reward items and payment method by coins only applicable for individual consumer member. \n 10.  Ismaya Corporate Rate is not applicable at Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly, The People’s Cafe Balikpapan, & Kitchenette Medan \n 11. Corporate rate benefits are only valid during the period of partnership. \n 12.  ISMAYA Group reserves the right to change or modify the benefits at any time with prior notice to the company partners \n",
+    "how-title": "How to use:",
+    "how-list": "1. Inform our staff to use NXTPUSH Partners 10% discount \n 2. Show your profile page on Fooma App that has tag NXTPUSH Partners or state your phone number \n"
+  },
+  "promo-membership-loka": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Dine-in and take away only, applicable 1-28 February 2023 \n 2. Promo not valid for event/group reservations \n 3. Promo can’t be combined with other promos",
+    "how-title": "How to use:",
+    "how-list": "1. Visit Djournal Coffee outlet to get ASMARALOKA promo \n"
+  },
+  "promo-membership-coin-cashback": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. Every transaction will get minimum 3% of cashback \n 2. Coin Cashback will injected maximum 1 x 24 hours \n 3. Valid for dine in, delivery, and take away \n",
+    "how-title": "How to use:",
+    "how-list": "1. Do any transaction could be dine in or delivery \n 2. Coins will auto injected to your account \n \n \n \n \n"
+  },
+  "promo-membership-discount-ongkir": {
+    "term": "Terms & Conditions:",
+    "term-list": "1. There's no minimum transaction \n 2. Valid on every delivery transactions",
+    "how-title": "How to use:",
+    "how-list": "1. Choose our product and add to cart \n 2. Put your delivery address \n 3. The discount delivery fee will auto applied \n \n \n \n"
+  },
+  "event-tiamo-sicilia": "Ciao! \n The door is open, tables are set, and you are cordially invited to experience our upcoming chef collaboration. Combining authentic Sicilian cuisines from an international-class Chef \n Lino Sauro \n with our very own Executive Chef \n Tommaso Gonfiantini \n These limited dishes pay a homage to the Italy’s largest island, Sicily. It merges the tastes of its landscape and multitude of diverse cultures. From flavour-filled coastline specialties, to traditional dessert you shouldn’t missed. \n Ti Amo, Sicilia! \n 23 Feb 2023 - Plaza Indonesia (0812-9907-3300) \n 24-25 Feb 2023 - Pondok Indah Mall 2 (0811-1460-838)",
+  "event-osteria-gia": "Ciao! \n Introducing 𝗜𝗹 𝗣𝗶𝗮𝘁𝘁𝗼 𝗗𝗲𝗹 𝗚𝗶𝗼𝗿𝗻𝗼, our daily special dish of each day curated by our very own Executive Chef 𝗧𝗼𝗺𝗺𝗮𝘀𝗼 𝗚𝗼𝗻𝗳𝗶𝗮𝗻𝘁𝗶𝗻𝗶. From creamy risotto to hearty pasta, there’s something special for everyone daily. \n Come join us for a journey of authentic Italian comfort food, while we transport you to Italy with your every bite. \n Stop by today, or make a reservation for later this week. \n Available at all Osteria GIA until 30th April 2023. \n Pondok Indah Mall 2 –  0811 1460 838 \n Pacific Place – 0815 1315 3300 \n Plaza Indonesia – 0812 9907 3300",
+  "event-tokyo-belly": "TERBATAS! Cobain 4 Menu Baru Ramen Tokyo Belly dengan kuah yang lebih kental & lebih gurih! Dapatkan EXTRA Cashback Coins & hadiah voucher DISKON tanpa minimum pembelian hingga 500K! \n Gyoza Ramen - Ramen dengan kuah Tori Paitan yang gurih dan kental dengan topping telur dan Gyoza isi ayam \n Premium Tori Ball Ramen - Premium Miso Tori Paitan Ramen dengan kuah kaldu ayam gurih dengan topping telur dan bakso ayam khas Jepang \n Sapporo Ramen - Ramen dengan kuah Tori Paitan, wijen, telur, irisan ayam panggang dan sayuran  \n Tantan Ramen - Ramen dengan kuah kaldu Miso Tori Paitan, wijen pedas, telur dan ayam cincang \n Tunggu apalagi minna-san? Mulai misinya sekarang juga!",
+  "cimb-niaga-ismaya-resto": "CIMB Niaga Program \n - Program : Discount 10% on F&B + 5% only on weekend (Saturday & Sunday) \n - Brand : The People’s Café, Pizza e Birra, Tokyo Belly, Kitchenette, Sushi Groove, Publik Markette & Djournal Coffee \n Syarat dan Ketentuan Program: \n 1.   Berlaku untuk transaksi menggunakan kartu kredit, debit, contactless dan Octo CIMB Niaga; \n 2.   Berlaku untuk semua F&B dari total bill, kecuali minuman beralkohol; \n 3.   Berlaku setiap hari, termasuk hari libur nasional; \n 4.   Berlaku untuk dine in, take away dan delivery (jika ada); \n 5.   Berlaku untuk Poin Xtra “Save Up To 100%” untuk Kartu Kredit dan Kartu Debit; \n 6.   Diskon TIDAK DAPAT DIGABUNGKAN dengan promosi lainnya.",
+  "cimb-niaga-ismaya-lifestyle": "CIMB Niaga Program \n - Program Regular : Discount 10% on F&B \n - Brand : Osteria GIA (Plaza Indonesia, Pacific Place & Pondok Indah Mall 2), Mr Fox (Jakarta & Surabaya) dan Social Garden \n Syarat dan Ketentuan Program: \n 1.   Berlaku untuk transaksi menggunakan kartu kredit, debit, contactless dan Octo CIMB Niaga; \n 2.   Berlaku untuk semua F&B dari total bill, kecuali minuman beralkohol; \n 3.   Berlaku setiap hari, termasuk hari libur nasional; \n 4.   Berlaku untuk dine in, take away dan delivery (jika ada); \n 5.   Berlaku untuk Poin Xtra “Save Up To 100%” untuk Kartu Kredit dan Kartu Debit; \n 6.   Diskon TIDAK DAPAT DIGABUNGKAN dengan promosi lainnya.",
+  "event-kitchenette-pork-belly": {
+    "desc": "Kitchenette - Pork Belly Specials Menu \n Don't miss out on our limited Pork Belly Specials for only 85k++! \n Pork Belly Pasta Cabai Garam \n Crispy pork belly and spaghetti mixed in cabai garam spiced. \n Pork Belly Pasta Carbonara \n The infamous spaghetti carbonara topped with crispy pork belly. \n Pork Belly Pasta in Wafu Sauce \n Crispy pork belly with spaghetti mixed in wafu sauce. \n Pork Belly Sambal Matah \n The combination between crispy pork belly with Hainan rice topped with our homemade sambal matah.",
+    "term": "1. Only available at Kitchenette Lippo Mall Puri, Mall Kelapa Gading and Surabaya Outlets. \n 2. Dine-in, Take away and delivery. \n 3. Available Everyday - All Day Long"
+  },
+  "event-kitchenette-tuesday-pasta": {
+    "desc": "Kitchenette - Tuesday Pasta \n If you're a pasta lover, Tuesday is your day! \n Walk in and get a special price for our signature pasta selections only 55k++ every Tuesday.",
+    "term": "1. Only available at All Kitchenette Jakarta & Surabaya Outlets. \n 2. Dine-in, Take away only. \n 3. Available Every Tuesday - All Day Long"
+  },
+  "event-serba-35-senin-kamis": "[SAVE & SHARE] MAKAN ENAK SUPER HEMAT! SERBA 35 RIBU! 😱😍  \n Kapan lagi makan kenyang & enak di mall mulai 30rb-an? Nikmati jajanan favorit kamu dengan harga spesial setiap Senin-Kamis! 🔥 \n TUNJUKKAN POST INI DI OUTLET & NIKMATI PROMONYA SEKARANG! ✅ \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+  "futrphuture": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee FutrPhuture. Customer wajib menunjukkan tagging FutrPhuture pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging FutrPhuture akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "kedo": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee KEDO. Customer wajib menunjukkan tagging KEDO pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging KEDO akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "stp": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Sakti Tama Proteksindo. Customer wajib menunjukkan tagging Sakti Tama Proteksindo pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Sakti Tama Proteksindo akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "event-mr-fox": "Come and immerse yourself in Japanese nightlife with street food and cocktails - this Wednesday at the house of Fox! \n Fox in Kabukicho \n A Karaoke Night by Reza Chandika & DJ Klapr With live cooking by Chef Wiem Kahyang Isha, games, and bottle promos \n Wednesday, March 1, 2023 \n 6 p.m. onwards \n Mr. Fox Energy Building SCBD, Ground Floor \n Dress up, drink up, and make memories with your best company! \n \n See you, Mr. Fox Jakarta🦊",
+  "bengkel": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Bengkel Seat Cemerlang. Customer wajib menunjukkan tagging Bengkel Seat Cemerlang pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Bengkel Seat Cemerlang akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "smi": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Solusi Mitratama Indonesia. Customer wajib menunjukkan tagging Solusi Mitratama Indonesia pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging SMI akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "here": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee HERE. Customer wajib menunjukkan tagging HERE pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging HERE akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "japfa": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee JAPFA Group. Customer wajib menunjukkan tagging JAPFA Group pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging JAPFA Group akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "toscana": {
+    "description": "Join us for an unforgettable evening of 'Vino in Toscana' as we showcase the rich flavors and aromas of Tuscany’s finest wines from Castello Banfi Winery, perfectly paired with our all time favorites 4-course menu. Don’t miss out on this exclusive one day event at Osteria GIA Plaza Indonesia.",
+    "loc": "Thursday, 16th March 2023 \n Osteria GIA Plaza Indonesia \n 0812 9907 3300 (WhatsApp)"
+  },
+  "mr-fox": {
+    "title": "Four solid reasons why you're in for an infinitely better week than ever at the house of Mr. Fox:",
+    "description": "- Wednesday, meet the foxiest people in town at Too Foxy To Handle, an insanely fun karaoke night with Hot Daddies! \n - On Thursday, drink up and refill your glass over and over because it's free-flow xx whiskey at Whiskey Whiskers! Live music by Diosdu. \n - No night is like Friday Night at the house of Fox! Up & Up will keep you company while you tipple! \n - Saturday calls for free-flow xx gin at Gin & Phonics! Drink up with Ronald and Maya. ",
+    "footer": "Meet me inside? Honestly, no night can be 100% enjoyable without you! \n \n Cheers, \n Mr. Fox"
+  },
+  "goship": {
+    "description": "Ini dia GO&SIP! Si kecil yang suka penasaran sama segala hal. \n  \n #KEPOGAKSIH sama si anak baru? \n \n Yuk langsung aja kenalan lewat promo Buy 1 Get 1 dan Signature Trio Bundle dari GO&SIP! \n Serbu promonya sekarang dan order di FOOMA! "
+  },
+  "soho-event": {
+    "description": "Savor Chef Adhitia Julisiandi latest creations, Social House Must-Haves. Dishes that transport you to a world of rich, bold flavors. \n The Spanish baked rice dish. Featuring topping options such as black ink seafood, slow-braised beef cheek, crockpot truffle chicken, and Iberico pork belly. \n If you're in the mood for some unforgettable comfort cuisine, head to Social House Grand Indonesia and relish these exclusive dishes. Trust us, your taste buds will thank you.  \n #SOHOUSE comfort cuisine at its finest."
+  },
+  "tokbel-thr-mei-2023": {
+    "description": "PROMO TERBATAS! Ramen Asli Jepang cuma 19 Ribu aja! \n Abis libur Ramadan, budget makan siang jadi pas-pasan? Tokyo Belly Ramen House solusinya! \n Nikmati menu andalan Classic Tori Paitan Ramen hanya dengan 19 ribu! Terbatas untuk 50 orang pertama setiap harinya. Jangan sampai kehabisan! \n *S&K Berlaku"
+  },
+  "mr-fox-annifoxsary-mei-2023": {
+    "description": "Cheers to six incredible years of laughter, memories, and unforgettable nights! \n As we celebrate Mr. Fox's 6th anniversary, we raise a glass to our loyal patrons who have been part of this incredible journey. Thank you for your continued support and for making these years truly remarkable. \n Join us as we commemorate this milestone with music, laughter, and the clinking of glasses. Let's continue to create magic for years to come! \n RSVP to embrace your #SilverSparkle. See you at Mr. Fox Jakarta!"
+  },
+  "social-garden-free-gin-mei-2023": {
+    "description": "Indulge in the artistry of our skilled mixologists who will craft unique gin concoctions, using all kinds of gin, infused with botanical wonders. As you sip on your drink, immerse yourself in the soulful melodies of our talented live musicians. \n Gather your friends and join us this Tuesday as we raise a glass to the beauty of gin and the joy of great company. \n Don't miss out on this exceptional night of Free Flow Gin and Live Music, only at our Garden oasis."
+  },
+  "soho-with-no-limit-mei-2023": {
+    "description": "Unwind and indulge in a sensational evening every Wednesday with Sip Without Limits, accompanied by the live performance of Diosdu. It's the perfect midweek escape that will transport you to a realm of pure enjoyment. \n Immerse yourself in the world of exquisite wines without any restrictions. As you savor each sip, let the melodies of the live music wash over you, setting the perfect backdrop for an enchanting evening with friends or loved ones. \n So mark your calendar and gather your friends for a delightful Wednesday night filled with unlimited wine and captivating live music."
+  },
+  "kitchenette-pasta-palooza-mei-2023": {
+    "description": "Treat your taste buds to a pasta extravaganza! From classic dish to modern twist, Pasta Palooza is a culinary adventure! \n Find out your favorite one with only 95k++! \n a.  Chili Crab Pasta \n Spaghetti sauteed with fresh crab and dried chilli, topped with parmesan cheese \n b. Pappardelle Al Ragu \n Papardelle pasta cooked with homemade beef ragù sauce and parmesan cheese \n c. Spaghetti Chicken Pesto \n Spaghetti cooked with homemade pesto sauce, cream cheese, marinated chicken, and fresh spinach \n Grab your seats now and don't miss out on our new limited time menu ✨"
+  },
+  "free-wtf-pizza-ebirra-mei-2023": {
+    "description": "Ola Tex Mex! Explore Pizza e Birra's new limited-time offer menu and join the mission to unlock FREE WTF tickets! Hurry up and seize this incredible chance to win FREE WTF Tickets while enjoying the best Tex Mex experience in town! \n How It Works \n 1. Purchase all three new Tex Mex dishes: Sloppy Joe Quesadilla, Beef Mexican Rice, and TexMex Meatball Pizza. \n 2. After you finish, you can do it again for more chances to win. \n Terms and Condition \n 1. This offer is exclusively for dine-in customers at any Pizza e Birra outlet. \n 2. The Fooma mission can be completed either in a single purchase or through multiple purchases. \n 3. WTF winners will be announced on 10th July for Surabaya and 17th July for Jakarta."
+  },
+  "free-wtf-pizza-ebirra-juni-2023": {
+    "description": "Ola Tex Mex! Explore Pizza e Birra's new limited-time offer menu and join the mission to unlock FREE WTF tickets! Hurry up and seize this incredible chance to win FREE WTF Tickets while enjoying the best Tex Mex experience in town! \n How It Works \n Purchase any Tex Mex dishes: Sloppy Joe Quesadilla, Beef Mexican Rice, and TexMex Meatball Pizza. With minimum purchase of Rp 200.000. \n Purchase any Tex Mex dishes: Sloppy Joe Quesadilla, Beef Mexican Rice, and TexMex Meatball Pizza. With minimum purchase of Rp 400.000. \n Terms and Condition \n This offer is exclusively for dine-in customers at any Pizza e Birra outlet. \n The Fooma mission can be completed either in a single purchase or through multiple purchases. \n WTF winners will be announced on 10th July for Surabaya and 17th July for Jakarta."
+  },
+  "espresso-based-drinks-juni-2023": {
+    "description": "Feeling in need of a caffeinated boost? We've got you covered! Enjoy 10K OFF espresso-based drinks on Monday at ISMAYA Resto outlets. Another great news, no minimum purchase! \n Terms & Conditions :  \n 1. Get 10K OFF on all purchases of espresso-based drinks at all ISMAYA Resto outlets with coffee menu items (except Tokyo Belly & SushiGroove). \n 2. Valid only for today. \n 3. No minimum purchase is required. \n 4. Valid for all dine-in transactions. \n 5. Cannot be combined with other promos. \n Unleash the monster within and savor the savings! 💥"
+  },
+  "your-voucher-50k-juni-2023": {
+    "description": "Complete 5 transactions with a minimum spend of 100K at all ISMAYA outlets and receive a voucher worth 50K with no minimum purchase required! \n Terms & Conditions : \n 1. Mission valid from 1st - 30th June, 2023. \n 2. Once all 5 transactions are made at Ismaya outlets, the voucher reward will be automatically granted \n 3. Vouchers can be used for dine-in and delivery. \n 4. Vouchers can be used at all ISMAYA outlets*  (except franchises). \n 5. Voucher reward is valid for 1-time redemption only \n 6. Vouchers can be used without a minimum purchase. \n 7. Voucher reward cannot be combined with other ongoing promotions. \n Start the journey now and treat yourself to a world of delights!"
+  },
+  "your-voucher-100k-juni-2023": {
+    "description": "Complete 4 transactions with a minimum spend of 250K at all ISMAYA outlets and receive a voucher worth 100K with no minimum purchase required. \n Terms & Conditions : \n 1. Mission valid from 1st - 30th June, 2023. \n 2. Once all 4 transactions are made at Ismaya outlets, the voucher reward will be automatically granted \n 3. Vouchers can be used for dine-in and delivery. \n 4. Vouchers can be used at all ISMAYA outlets*  (except franchises). \n 5. Voucher reward is valid for 1-time redemption only \n 6. Vouchers can be used without a minimum purchase. \n 7. Voucher reward cannot be combined with other ongoing promotions. \n Start the journey now and treat yourself to a world of delights!"
+  },
+  "your-voucher-75k-juni-2023": {
+    "description": "Complete 3 transactions with a minimum spend of 500K at all ISMAYA outlets and receive a voucher worth 75K with no minimum purchase required. \n Terms & Conditions : \n 1. Mission valid from 1st - 30th June, 2023. \n 2. Once all 3 transactions are made at Ismaya outlets, the voucher reward will be automatically granted \n 3. Vouchers can be used for dine-in and delivery. \n 4. Vouchers can be used at all ISMAYA outlets*  (except franchises). \n 5. Voucher reward is valid for 1-time redemption only \n 6. Vouchers can be used without a minimum purchase. \n 7. Voucher reward cannot be combined with other ongoing promotions. \n Start the journey now and treat yourself to a world of delights!"
+  },
+  "your-voucher-225k-juni-2023": {
+    "description": "Complete 3 transactions with a minimum spend of 1500K at all ISMAYA outlets and receive a voucher worth 225K with no minimum purchase required. \n Terms & Conditions : \n 1. Mission valid from 1st - 30th June, 2023. \n 2. Once all 3 transactions are made at Ismaya outlets, the voucher reward will be automatically granted \n 3. Vouchers can be used for dine-in and delivery. \n 4. Vouchers can be used at all ISMAYA outlets*  (except franchises). \n 5. Voucher reward is valid for 1-time redemption only \n 6. Vouchers can be used without a minimum purchase. \n 7. Voucher reward cannot be combined with other ongoing promotions."
+  },
+  "friyay-basic-juni-2023": {
+    "description": "Congratulations, you've earned a free item from FOOMA! \n Enjoy a complimentary item of your choice: \n🍕 Pizza e Birra: Pastrami Classic Pizza \n 🍔 Kitchenette: Classic Double CheeseBurger \n Treat yourself to a mouthwatering delight. Indulge in the savory flavors of your choice and savor every bite \n This exclusive offer ONLY lasts for TODAY! Hurry up, claim your free item NOW, and enjoy an elevated dining experience. \n Bon appétit!"
+  },
+  "friyay-silver-juni-2023": {
+    "description": "Congratulations, you've earned a free item from FOOMA! \n Enjoy a complimentary item of your choice: \n 🍽️ Pizza e Birra: Champion Platter \n🥩 Kitchenette: Kitchenette Steak Frites Rib Eye \n Treat yourself to a mouthwatering delight. Indulge in the savory flavors of your choice and savor every bite. \n This exclusive offer ONLY lasts for TODAY! Hurry up, claim your free item NOW, and enjoy an elevated dining experience. \n Bon appétit!"
+  },
+  "friyay-gold-juni-2023": {
+    "description": "Congratulations, you've earned a free item from FOOMA! \n Enjoy a complimentary item of your choice: \n🍕 Pizza e Birra: Meat Loaded Giant Pizza Beef \n 🍖 Kitchenette: Traditional Grilled Beef Ribs \n Treat yourself to a mouthwatering delight. Indulge in the savory flavors of your choice and savor every bite \n This exclusive offer ONLY lasts for TODAY! Hurry up, claim your free item NOW, and enjoy an elevated dining experience. \n Bon appétit!"
+  },
+  "friyay-diamond-juni-2023": {
+    "description": "Congratulations, you've earned a free item from us! \n Enjoy a complimentary item of your choice from our participating outlets: \n🍸 Social House: Wine / Gin (By Glass) OR Mentaiko Spaghetti \n🌿 Social Garden: Gin (By Glass) OR Umami Xo Congee \n🦊 Mr. Fox: Cocktail OR Chicken Karaage \n🍝 Osteria Gia: Whisky OR Salmon Filetto OR Spaghetti Del Pescatoree \n Treat yourself to a mouthwatering delight. Indulge in the savory flavors of your choice and savor every bite \n This exclusive offer ONLY lasts for TODAY! Hurry up, claim your free item NOW, and enjoy an elevated dining experience. \n Bon appétit!"
+  },
+  "friyay-black-juni-2023": {
+    "description": "Congratulations, you've earned a free item from us! \n Enjoy a complimentary item of your choice from our participating outlets: \n 🍸 Social House: Alcohol (By Glass) OR Mentaiko Spaghetti \n 🌿 Social Garden: Alcohol (By Glass) OR Carnivore or Beer-Batter Fish and Chips \n 🦊 Mr. Fox: Crispy Skirt Crab Gyoza OR Thai Tea \n 🍝 Osteria Gia: Alcohol (By Glass) OR Salmon Filetto or Spaghetti Del Pescatore \n ☁️ SKYE: Alcohol (By Glass) OR Calamares \n 🌙 A/A: Alcohol (By Glass) OR Truffle Bikini Sandwich \n Treat yourself to a mouthwatering delight. Indulge in the savory flavors of your choice and savor every bite \n This exclusive offer ONLY lasts for TODAY! Hurry up, claim your free item NOW, and enjoy an elevated dining experience. \n Bon appétit!"
+  },
+  "sweetuesday-surprise-treats-juni-2023": {
+    "description": "Get ready for a tantalizing Tuesday filled with sweetness! 🍰 \n Enjoy complimentary free dessert from your favorite brands. Check your voucher now and don't miss out on these delightful treats. \n 1. Free dessert from your favorite brand with a minimum spend \n 2. Valid every Tuesday \n 3. Valid for all dine-in transactions \n 4. Cannot be combined with other promos \n 5. Valid at ISMAYA outlets except franchise outlets \n Let's make your Tuesday extra sweet!"
+  },
+  "thurstyday-wtf-juni-2023": {
+    "description": "Thurstyday Buzz: Sip on your favorite coffees and beverages with a delightful 20% OFF at all ISMAYA outlets. \n No minimum purchase needed! Join us and raise your cups for this unbeatable offer! ☕️🎉 \n TERMS & CONDIITONS \n 1. Get 20% OFF on Coffee and Beverages (excl. Alcoholic Beverages) \n 2. Valid only for today \n 3. No minimum purchase is required. \n 4. Valid for all dine-in transactions. \n 5. Cannot be combined with other promos. \n 6. Valid at all ISMAYA Resto and Lifestyle outlets except franchise outlets. \n Check your voucher now and don't miss out on this exclusive offer!"
+  },
+  "by-1-get-1-snacks-juni-2023": {
+    "description": "WACKSNACKDAY is here! \n Treat yourself to Buy 1 Get 1 FREE snacks at ISMAYA outlets* with no minimum purchase required. \n Don't miss out on this tasty deal and check your voucher NOW! \n Terms & Conditions : \n 1. Buy 1 Get 1 FREE Snacks from your favorite brand \n 2. Valid only for today \n 3. No minimum purchase is required \n 4. Valid for all dine-in transactions \n 5. Cannot be combined with other promos \n 6. Valid at all The People's Cafe outlets except franchise outlets"
+  },
+  "sogar-must-haves-standouts-juni-2023": {
+    "description": "Get ready to 'leaf' your taste buds wanting more because the highly anticipated Must-Haves and Standouts is here! \n Prepare for a culinary journey like no other, featuring 8 Must-haves, fresh and innovative dishes that showcase nutritious ingredients and 7 Standouts, the epitome of comfort cuisine. \n From vibrant salads to delectable main courses, our new menu is designed to satisfy both your cravings and your health-conscious desires. Make your reservation and get ready to dig into a garden of flavorful delights!"
+  },
+  "exclusive-20-coins-rewards": {
+    "description": "HEY, BEEN AWHILE! \n Revive your FOOMA membership and get rewarded! Yes, you have 20% cashback coins for your upcoming visit to Ismaya resto outlets. Come to the nearest Ismaya resto outlets, NOW! and show your QR code FOOMA member to our staff. \n Valid at all Pizza e Birra, Kitchenette, Publik Markette, The People's Cafe, Tokyo Belly, Sushigroove outlets, except: Balikpapan, Airport Soetta T3, Medan, Makasar. \n TERMS & CONDITIONS: \n - Valid until 30 June 2023 \n - Valid every day, during operational hours \n - Valid for all menus \n - Can't be combined with other promotions \n - 20% cashback coins will be applied before tax & service \n HOW TO USE : \n - Show QR code member to our staff to get the 20% cashback coins"
+  },
+  "enjoy-complimentary-juni-2023": {
+    "description": "The weekend is here, and we've got your cravings covered! \n Enjoy complimentary FREE DISHES from your favorite brands. Claim your voucher NOW and enjoy a weekend full of flavors! 🍲🎁  \n Terms & Conditions : \n 1. Free Dishes from your favorite brand with a minimum spend \n 2. Valid only for today \n 3. Valid for all dine-in transactions \n 4. Cannot be combined with other promos \n 5. Valid at ISMAYA outlets* except franchise outlets"
+  },
+  "all-food-15-mei-2023": {
+    "title": "ENJOY 15% OFF FOR YOUR SECOND PURCHASE",
+    "description": "TERMS & CONDITIONS \n 1. Valid for All Djournal Coffee Outlets, except Djournal Airport Terminal 3 \n 2. 15% OFF voucher is available only for FOOMA members. \n 3. 15% OFF voucher is valid for all menu items, except merchandise and coffee catering, with no minimum purchase requirement. \n 4. This program cannot be combined with other promotions. \n 5. 15% OFF voucher is valid for purchases up to Rp300,000 max.",
+    "footer": "HOW TO USE \n Show a voucher code or QR code to our staff at the cashier when you pay."
+  },
+  "vino-in-bruzzo-mei-2023": {
+    "title": "𝗢𝘀𝘁𝗲𝗿𝗶𝗮 𝗚𝗜𝗔 invites you to indulge in a sensory symphony of flavors at our upcoming wine-pairing event 𝙑𝙞𝙣𝙤 𝙞𝙣 𝘼𝙗𝙧𝙪𝙯𝙯𝙤, where wines from the region of Abruzzo harmonize with special menus crafted by 𝗖𝗵𝗲𝗳 𝗧𝗼𝗺𝗺𝗮𝘀𝗼 𝗚𝗼𝗻𝗳𝗶𝗮𝗻𝘁𝗶𝗻𝗶.",
+    "description": "𝗩𝗶𝗻𝗼 𝗶𝗻 𝗔𝗯𝗿𝘂𝘇𝘇𝗼 \n Exclusive 4-course set menu paired with three Abruzzo wines \n Osteria GIA Pacific Place \n Available all-day, May 30-31, 2023 \n IDR 600k++/pax ",
+    "footer": "RSVP: 0815-1315-3300"
+  },
+  "kitchenete-ramadhan": {
+    "description": "Make your Ramadan a delightful one with Kitchenette's Ramadan Specials! \n Start from 95K++ and you can experience the taste of: ",
+    "menu1Title": "Bebek Goreng Urap",
+    "menu1": "a half portion of marinated duck served with steamed rice, fresh urap vegetables, fried tempe, and green sambal.",
+    "menu2": "fried glass noodles and scrambled eggs alongside rib eye with balado seasoning.",
+    "menu2Title": "Bee Hoon Rib Eye Balado",
+    "menu3Title": "Baramundi Tuturuga",
+    "menu3": "fresh barramundy fish marinated with traditional yellow seasoning, vegetables, and steamed rice.",
+    "footer": "Available on all Kitchenette Outlets Jakarta & Surabaya"
+  },
+  "sehatq": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee SehatQ. Customer wajib menunjukkan tagging SehatQ pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging SehatQ akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "shopee": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Shopee. Customer wajib menunjukkan tagging Shopee pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Shopee akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "sanskara": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Sanskara. Customer wajib menunjukkan tagging Sanskara pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Sanskara akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "alhasri": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Al Hasri. Customer wajib menunjukkan tagging Al Hasri pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Al Hasri akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "mdirect": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee M Direct. Customer wajib menunjukkan tagging M Direct pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging M Direct akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "estadana": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Esta Dana Ventura. Customer wajib menunjukkan tagging Esta Dana Ventura pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Esta Dana Ventura akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "nma": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Notaris Mahedra Adinegara. Customer wajib menunjukkan tagging Notaris Mahedra Adinegara pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Notaris Mahedra Adinegara akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "eastventures": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee East Ventures. Customer wajib menunjukkan tagging East Ventures pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging East Ventures akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "hippi": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee HIPPI. Customer wajib menunjukkan tagging HIPPI pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging HIPPI akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "inare": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee Inare. Customer wajib menunjukkan tagging Inare pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging Inare akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "emtek-group": {
+    "term-title": "Syarat dan ketentuan Diskon",
+    "term-list": "1. Diskon Corporate Rate berlaku di semua outlet Resto & Lifestyle. \n 2. Program hanya berlaku untuk Employee EMTEK Group. Customer wajib menunjukkan tagging EMTEK Group pada halaman profil Aplikasi Ismaya atau dengan menyebutkan nomor ponsel yang terdaftar \n 3. Hanya berlaku untuk makan di tempat (dine in) \n 4. Berlaku setiap kali transaksi \n 5. Berlaku setiap hari (Senin sampai Minggu) \n 6. Tidak ada minimum pemesanan \n 7. Tidak berlaku untuk minuman beralkohol \n 8. Tidak dapat diakumulasikan dengan voucher lainnya \n 9. Tidak dapat digabung dengan program promosi lainnya \n 10. Tidak berlaku di Djournal Coffee Terminal 3 Soekarno Hatta Airport, Pizza E Birra Makassar, Tokyo Belly & The People’s Cafe Balikpapan, & Kitchenette Medan",
+    "how-title": "Cara penggunaan Diskon:",
+    "how-list": "1. Customer menginformasikan kepada staff di outlet Ismaya untuk penggunaan Diskon Corporate Rate 15% \n 2. Customer wajib mengunduh dan mendaftarkan diri melalui aplikasi Ismaya \n 3. Tagging EMTEK Group akan muncul pada halaman profil Aplikasi \n 4. Customer menunjukkan halaman profil di dalam Aplikasi pada saat bertransaksi di outlet-outlet Ismaya atau menyebutkan nomor ponsel yang terdaftar. \n 5. Staff di outlet akan mengaplikasikan Diskon Corporate Rate 15% pada transaksi Customer sesuai dengan syarat dan ketentuan di atas. \n 6. Customer membayar tagihan dari transaksi tersebut secara langsung di outlet."
+  },
+  "tpc-jajanan-favorit-ramadan": {
+    "description": "WAKTU INDONESIA BAGIAN BUKBER! \n Sekarang, kamu bisa nikmati jajanan favorit kamu sambil bukber with bestie & family di dalem mall! \n WAJIB COBA: Sate Taichan Gemoy, Nasi Guyur Tikungan, Soto Koya Raya, Bakwan Jagung Silaturahmi, Es Jeruk & Es Blewah Mewah \n Bukber kenyang, silaturahmi jadi senang! Yuk, mampir ke The People’s Cafe sekarang!"
+  },
+  "skye-rare-mei-2023": {
+    "description": "Prepare to savor SKYE’s latest masterpiece! \n Our highly-anticipated new menu features an exquisite selection of rare and exclusive meat cuts that are only available for a limited time. \n Satisfy your cravings with our handpicked selection of premium cuts, \n including the melt-in-your-mouth Rubia Gallega and the delectable Chateaubriand. For a truly exceptional dining experience, discover the Venison Loin, a rare and delicately flavored meat that will tantalize your taste buds and leave you yearning for more. \n \n RSVP to start your #SKYEGASM journey"
+  },
+  "social-house-mei-2023": {
+    "description": "Savor Chef Adhitia Julisiandi latest creations, Social House Must-Haves & Standouts. Dishes that transport you to a world of rich and bold flavors. \n The Spanish Baked Rice dish feature topping options such as black ink seafood, slow-braised beef cheek, crockpot truffle chicken, and Iberico pork belly.\n If you’re in the mood for some unforgettable comfort cuisine, head over to Social House Grand Indonesia East Mall and relish these elevated comfort food. Your taste buds will thank you.\n #SOHOUSE"
+  },
+  "hnm-agustus-2023": {
+    "description": "H&M is feeling the heat, so they're giving FOOMA members a sweet 10% off on all purchases in-store. Stock up on all your fall essentials without breaking the bank. So what are you waiting for? Head to H&M today, show your FOOMA’s profile & get the 10% off \n Term and Condition \n 1. Valid at H&M outlets in Pacific Place, Gandaria City, Pondok Indah Mall, Kota Kasablanka, Senayan City, & Grand Indonesia (the implementation in all Indonesian outlets will be informed in the following memo) \n 2. Only valid on weekdays (Monday, Tuesday, Wednesday, Thursday, & Friday) \n 3. Customers must show the 'Profile' page in the FOOMA application and also their phone number at the checkout (Appendix below) \n 4. H&M will record the customer's phone number for reporting and validation purposes \n 5. This promotion is not valid for online purchases \n 6. There is no minimum purchase or maximum discount \n 7. This promotion cannot be combined with other promotions \n 8. This promotion is only valid for regular-priced items \n"
+  }
+}
